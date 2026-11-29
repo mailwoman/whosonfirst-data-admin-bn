@@ -9,6 +9,18 @@
     "geom:bbox":"114.54291,4.71375,114.54291,4.71375",
     "geom:latitude":4.71375,
     "geom:longitude":114.54291,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Kampung Sungai Paku",
+    "gn:country_code":"BN",
+    "gn:dem":4,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13606567,
+    "gn:latitude":4.71375,
+    "gn:longitude":114.54291,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Kampung Sungai Paku",
+    "gn:timezone":"Asia/Brunei",
     "iso:country":"BN",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669495 (Tutong), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13606567: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13606567"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895090093,
-    "wof:lastmodified":1795746172,
+    "wof:lastmodified":1795932381,
     "wof:name":"Kampung Sungai Paku",
     "wof:parent_id":85669495,
     "wof:placetype":"locality",

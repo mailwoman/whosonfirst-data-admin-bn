@@ -9,6 +9,18 @@
     "geom:bbox":"115.02685,5.00234,115.02685,5.00234",
     "geom:latitude":5.00234,
     "geom:longitude":115.02685,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kampung Salar",
+    "gn:country_code":"BN",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13626512,
+    "gn:latitude":5.00234,
+    "gn:longitude":115.02685,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Kampung Salar",
+    "gn:timezone":"Asia/Brunei",
     "iso:country":"BN",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669487 (Brunei and Muara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13626512: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13626512"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895012838,
-    "wof:lastmodified":1795735084,
+    "wof:lastmodified":1795932381,
     "wof:name":"Kampung Salar",
     "wof:parent_id":85669487,
     "wof:placetype":"locality",

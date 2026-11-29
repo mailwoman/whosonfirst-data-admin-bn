@@ -9,6 +9,18 @@
     "geom:bbox":"114.88638,4.89612,114.88638,4.89612",
     "geom:latitude":4.89612,
     "geom:longitude":114.88638,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kampung Perpindahan Mata-Mata",
+    "gn:country_code":"BN",
+    "gn:dem":39,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13626552,
+    "gn:latitude":4.89612,
+    "gn:longitude":114.88638,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Kampung Perpindahan Mata-Mata",
+    "gn:timezone":"Asia/Brunei",
     "iso:country":"BN",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669487 (Brunei and Muara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13626552: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13626552"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895012855,
-    "wof:lastmodified":1795735084,
+    "wof:lastmodified":1795932381,
     "wof:name":"Kampung Perpindahan Mata-Mata",
     "wof:parent_id":85669487,
     "wof:placetype":"locality",
