@@ -9,7 +9,20 @@
     "geom:bbox":"114.77904,4.63666,114.77904,4.63666",
     "geom:latitude":4.63666,
     "geom:longitude":114.77904,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"13606598",
+    "gn:asciiname":"Hutan Simpan Bukit Ladan",
+    "gn:country_code":"BN",
+    "gn:dem":216,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13631424,
+    "gn:latitude":4.63666,
+    "gn:longitude":114.77904,
+    "gn:modification_date":"2026-06-07",
+    "gn:name":"Hutan Simpan Bukit Ladan",
     "gn:population":8,
+    "gn:timezone":"Asia/Brunei",
     "iso:country":"BN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85669495 (Tutong), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631424: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631424"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895090100,
-    "wof:lastmodified":1795746172,
+    "wof:lastmodified":1795932381,
     "wof:name":"Hutan Simpan Bukit Ladan",
     "wof:parent_id":85669495,
     "wof:placetype":"locality",

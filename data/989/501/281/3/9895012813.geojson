@@ -9,6 +9,18 @@
     "geom:bbox":"114.63343,4.66202,114.63343,4.66202",
     "geom:latitude":4.66202,
     "geom:longitude":114.63343,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Kampung Pak Bidang",
+    "gn:country_code":"BN",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13606594,
+    "gn:latitude":4.66202,
+    "gn:longitude":114.63343,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Kampung Pak Bidang",
+    "gn:timezone":"Asia/Brunei",
     "iso:country":"BN",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669495 (Tutong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13606594: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13606594"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895012813,
-    "wof:lastmodified":1795735084,
+    "wof:lastmodified":1795932381,
     "wof:name":"Kampung Pak Bidang",
     "wof:parent_id":85669495,
     "wof:placetype":"locality",

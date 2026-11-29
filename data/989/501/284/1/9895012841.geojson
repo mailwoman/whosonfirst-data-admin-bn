@@ -9,6 +9,18 @@
     "geom:bbox":"114.84709,4.88415,114.84709,4.88415",
     "geom:latitude":4.88415,
     "geom:longitude":114.84709,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kampung Pasai",
+    "gn:country_code":"BN",
+    "gn:dem":47,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13626519,
+    "gn:latitude":4.88415,
+    "gn:longitude":114.84709,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Kampung Pasai",
+    "gn:timezone":"Asia/Brunei",
     "iso:country":"BN",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669487 (Brunei and Muara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13626519: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13626519"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895012841,
-    "wof:lastmodified":1795735084,
+    "wof:lastmodified":1795932381,
     "wof:name":"Kampung Pasai",
     "wof:parent_id":85669487,
     "wof:placetype":"locality",

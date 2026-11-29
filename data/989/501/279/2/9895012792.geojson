@@ -9,6 +9,18 @@
     "geom:bbox":"115.19657,4.78495,115.19657,4.78495",
     "geom:latitude":4.78495,
     "geom:longitude":115.19657,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Kampung Piasau-Piasau",
+    "gn:country_code":"BN",
+    "gn:dem":55,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13603206,
+    "gn:latitude":4.78495,
+    "gn:longitude":115.19657,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Kampung Piasau-Piasau",
+    "gn:timezone":"Asia/Brunei",
     "iso:country":"BN",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669491 (Temburong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13603206: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13603206"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895012792,
-    "wof:lastmodified":1795735084,
+    "wof:lastmodified":1795932381,
     "wof:name":"Kampung Piasau-Piasau",
     "wof:parent_id":85669491,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"114.94673,4.87307,114.94673,4.87307",
     "geom:latitude":4.87307,
     "geom:longitude":114.94673,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kampung Setia A",
+    "gn:country_code":"BN",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13626554,
+    "gn:latitude":4.87307,
+    "gn:longitude":114.94673,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Kampung Setia A",
+    "gn:timezone":"Asia/Brunei",
     "iso:country":"BN",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85669487 (Brunei and Muara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13626554: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13626554"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895012857,
-    "wof:lastmodified":1795735084,
+    "wof:lastmodified":1795932381,
     "wof:name":"Kampung Setia A",
     "wof:parent_id":85669487,
     "wof:placetype":"locality",

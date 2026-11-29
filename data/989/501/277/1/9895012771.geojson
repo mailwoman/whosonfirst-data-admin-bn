@@ -9,6 +9,19 @@
     "geom:bbox":"115.04577,4.62933,115.04577,4.62933",
     "geom:latitude":4.62933,
     "geom:longitude":115.04577,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"1313",
+    "gn:asciiname":"Kampung Simbatang",
+    "gn:country_code":"BN",
+    "gn:dem":105,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13603167,
+    "gn:latitude":4.62933,
+    "gn:longitude":115.04577,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Kampung Simbatang",
+    "gn:timezone":"Asia/Brunei",
     "iso:country":"BN",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669491 (Temburong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13603167: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13603167"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895012771,
-    "wof:lastmodified":1795735084,
+    "wof:lastmodified":1795932381,
     "wof:name":"Kampung Simbatang",
     "wof:parent_id":85669491,
     "wof:placetype":"locality",

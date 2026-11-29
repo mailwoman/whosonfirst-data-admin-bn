@@ -9,7 +9,19 @@
     "geom:bbox":"114.73372,4.76686,114.73372,4.76686",
     "geom:latitude":4.76686,
     "geom:longitude":114.73372,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Bekiau",
+    "gn:country_code":"BN",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13631422,
+    "gn:latitude":4.76686,
+    "gn:longitude":114.73372,
+    "gn:modification_date":"2026-04-23",
+    "gn:name":"Bekiau",
     "gn:population":169,
+    "gn:timezone":"Asia/Brunei",
     "iso:country":"BN",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669495 (Tutong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631422: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631422"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895012862,
-    "wof:lastmodified":1795735084,
+    "wof:lastmodified":1795932381,
     "wof:name":"Bekiau",
     "wof:parent_id":85669495,
     "wof:placetype":"locality",

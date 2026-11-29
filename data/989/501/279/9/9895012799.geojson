@@ -9,7 +9,19 @@
     "geom:bbox":"114.66288,4.81393,114.66288,4.81393",
     "geom:latitude":4.81393,
     "geom:longitude":114.66288,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Bukit Bendera",
+    "gn:country_code":"BN",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13606573,
+    "gn:latitude":4.81393,
+    "gn:longitude":114.66288,
+    "gn:modification_date":"2026-04-26",
+    "gn:name":"Bukit Bendera",
     "gn:population":931,
+    "gn:timezone":"Asia/Brunei",
     "iso:country":"BN",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669495 (Tutong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13606573: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13606573"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895012799,
-    "wof:lastmodified":1795735084,
+    "wof:lastmodified":1795932381,
     "wof:name":"Bukit Bendera",
     "wof:parent_id":85669495,
     "wof:placetype":"locality",
